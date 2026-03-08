@@ -1,0 +1,12 @@
+
+import React from 'react';
+import { View, Text, Button } from 'react-native';
+
+export default function ReviewScreen() {
+  return (
+    <View style={{ padding: 20 }}>
+      <Text>Review Captured Data</Text>
+      <Button title="Confirm" onPress={() => {}} />
+    </View>
+  );
+}
